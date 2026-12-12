@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "testpack",
+      "name": "Тестовая сборка",
+      "description": "Проверка установки и обновлений",
+      "repo": "CoolModpacker/TestPack",
+      "branch": "main"
+    }
+  ]
+}
