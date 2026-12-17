@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "1.6.3",
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "allowedRoots": [
+    "mods"
+  ],
+  "files": [
+    {
+      "path": "mods/autosync-neoforge-1.21.1-1.6.3.jar",
+      "url": "https://github.com/CoolModpacker/AutoSync/releases/download/v1.6.3/autosync-neoforge-1.21.1-1.6.3.jar",
+      "sha512": "56542938d12806c1d48ed262a584322913461835823c9119261e825758ddb9632065d5512e28c86fd97e215a4b0f19331abd02915ada63d419fcc89de7d2fcbc",
+      "size": 710653,
+      "modId": "autosync"
+    }
+  ],
+  "delete": [
+    "mods/autosync-neoforge-1.21.1-1.1.0.jar",
+    "mods/autosync-neoforge-1.21.1-1.2.0.jar",
+    "mods/autosync-neoforge-1.21.1-1.3.0.jar",
+    "mods/autosync-neoforge-1.21.1-1.4.0.jar",
+    "mods/autosync-neoforge-1.21.1-1.5.0.jar",
+    "mods/autosync-neoforge-1.21.1-1.5.1.jar",
+    "mods/autosync-neoforge-1.21.1-1.5.2.jar",
+    "mods/autosync-neoforge-1.21.1-1.6.2.jar"
+  ]
+}

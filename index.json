@@ -2,11 +2,20 @@
   "schema": 1,
   "packs": [
     {
-      "id": "testpack",
-      "name": "Тестовая сборка",
-      "description": "Проверка установки и обновлений",
-      "repo": "CoolModpacker/TestPack",
-      "branch": "main"
+      "id": "autosync-update",
+      "name": "AutoSync 1.6.3",
+      "description": "Замена 1.5.2 на 1.6.3 (хотфикс)",
+      "repo": "CoolModpacker/Packs",
+      "branch": "main",
+      "basePath": "packs/autosync-update",
+      "author": "CoolModpacker",
+      "version": "1.6.3",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ]
     }
   ]
 }

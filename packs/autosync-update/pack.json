@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "autosync-update",
+  "name": "AutoSync 1.6.3",
+  "description": "Публикация обновления AutoSync 1.5.2 до 1.6.3 (хотфикс) для NeoForge 1.21.1.",
+  "author": "CoolModpacker",
+  "contact": "https://github.com/CoolModpacker/AutoSync",
+  "screenshots": [],
+  "minecraft": [
+    "1.21.1"
+  ],
+  "loaders": [
+    "NeoForge"
+  ],
+  "version": "1.6.3",
+  "updatedAt": "2026-12-17T10:47:00Z",
+  "license": "",
+  "website": "https://github.com/CoolModpacker/AutoSync",
+  "allowedRoots": [
+    "mods"
+  ],
+  "variants": {
+    "neoforge-1.21.1": {
+      "version": "1.6.3",
+      "manifest": "manifests/neoforge-1.21.1.json"
+    }
+  }
+}
